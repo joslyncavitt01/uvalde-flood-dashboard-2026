@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T17:33:56Z",
+  "lastUpdated": "2026-11-30T17:49:42Z",
   "totals": {
     "total": 377,
     "dogs": 242,
@@ -295,7 +295,7 @@
       "cats": 2,
       "city": "Dilley",
       "county": "Frio",
-      "nwsZone": null,
+      "nwsZone": "Infested Zone",
       "firstIntake": "2026-07-13",
       "lastIntake": "2026-07-18",
       "On Property": 0,
@@ -313,7 +313,7 @@
       "cats": 3,
       "city": "Cotulla",
       "county": "La Salle",
-      "nwsZone": null,
+      "nwsZone": "Infested Zone",
       "firstIntake": "2026-07-20",
       "lastIntake": "2026-07-21",
       "On Property": 1,
@@ -385,7 +385,7 @@
       "cats": 0,
       "city": "Hondo",
       "county": "Medina",
-      "nwsZone": null,
+      "nwsZone": "Infested Zone",
       "firstIntake": "2026-07-16",
       "lastIntake": "2026-07-16",
       "On Property": 0,

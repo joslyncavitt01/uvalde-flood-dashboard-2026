@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T16:57:12Z",
+  "lastUpdated": "2026-12-10T17:12:57Z",
   "totals": {
     "total": 377,
     "dogs": 242,
@@ -434,10 +434,17 @@
   "byLocation": [
     {
       "property": "TLAC",
+      "area": "Building 1 - Dog",
+      "total": 2,
+      "dogs": 2,
+      "cats": 0
+    },
+    {
+      "property": "TLAC",
       "area": "Ringworm",
-      "total": 3,
+      "total": 2,
       "dogs": 0,
-      "cats": 3
+      "cats": 2
     },
     {
       "property": "TLAC",
@@ -448,10 +455,10 @@
     },
     {
       "property": "TLAC",
-      "area": "Building 1 - Dog",
-      "total": 2,
-      "dogs": 2,
-      "cats": 0
+      "area": "TLAC Cattery",
+      "total": 1,
+      "dogs": 0,
+      "cats": 1
     },
     {
       "property": "TLAC",

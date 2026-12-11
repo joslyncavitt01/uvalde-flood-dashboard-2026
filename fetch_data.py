@@ -47,6 +47,15 @@ STATUS_TO_BUCKET = {
     "Available - Sleepover Foster": "In Foster (Available for Adoption)",
     "Available (Shelter)": "On Property",
     "Unavailable (Shelter)": "On Property",
+    # Added 2026-12-11: not in the original 377-animal snapshot, so these two had no
+    # observed status->bucket pair to reverse-engineer from.
+    # "Unavailable - Shelter BQ" grouped by ShelterLuv's own StatusTypes lookup table
+    # (~/Downloads/ShelterLuv_Lookup_Tables/) under Shelter/Unavailable-Shelter -- the
+    # same group as "Unavailable (Shelter)" above.
+    "Unavailable - Shelter BQ": "On Property",
+    # "Ready to Outcome Pre-Adopt (Adopter)" confirmed by Joslyn as a Pre-Adopt status,
+    # same bucket as the other Pre-Adopt statuses below.
+    "Ready to Outcome Pre-Adopt (Adopter)": "Adopted / Pending",
     "Deceased": "Deceased",
     "Healthy in Home": "Adopted / Pending",
     "Possible Adoption - No Contract (Foster)": "In Foster (Unavailable for Adoption)",

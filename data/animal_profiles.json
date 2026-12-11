@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T22:53:31Z",
+  "lastUpdated": "2026-12-11T23:03:35Z",
   "buckets": [
     "On Property",
     "In Foster (Available for Adoption)",
@@ -42378,7 +42378,7 @@
       "shelterCity": "Boerne",
       "shelterCounty": "Kendall",
       "status": "Unavailable - Shelter BQ",
-      "bucket": "In Foster (Available for Adoption)",
+      "bucket": "On Property",
       "outcomeType": "Outcome.Foster",
       "outcomeDate": "2026-12-02",
       "transferredTo": null,

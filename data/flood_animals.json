@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T18:45:31Z",
+  "lastUpdated": "2026-12-11T06:02:58Z",
   "totals": {
     "total": 377,
     "dogs": 242,
@@ -241,7 +241,7 @@
       "cats": 5,
       "city": "San Antonio",
       "county": "Bexar",
-      "nwsZone": null,
+      "nwsZone": "Surveillance Zone",
       "firstIntake": "2026-07-15",
       "lastIntake": "2026-07-17",
       "On Property": 0,

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T20:02:11Z",
+  "lastUpdated": "2026-12-11T20:17:36Z",
   "totals": {
     "total": 377,
     "dogs": 242,
@@ -434,6 +434,13 @@
   "byLocation": [
     {
       "property": "TLAC",
+      "area": "Building 1 - Dog",
+      "total": 2,
+      "dogs": 2,
+      "cats": 0
+    },
+    {
+      "property": "TLAC",
       "area": "Cat Intake Room",
       "total": 2,
       "dogs": 0,
@@ -445,13 +452,6 @@
       "total": 2,
       "dogs": 0,
       "cats": 2
-    },
-    {
-      "property": "TLAC",
-      "area": "Building 1 - Dog",
-      "total": 2,
-      "dogs": 2,
-      "cats": 0
     },
     {
       "property": "TLAC",
@@ -513,17 +513,17 @@
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Possible Adoption - No Contract (Foster)",
-      "total": 2,
-      "dogs": 1,
-      "cats": 1
-    },
-    {
-      "bucket": "In Foster (Unavailable for Adoption)",
       "status": "Unavailable - Foster to Adopt (Foster)",
       "total": 2,
       "dogs": 0,
       "cats": 2
+    },
+    {
+      "bucket": "In Foster (Unavailable for Adoption)",
+      "status": "Possible Adoption - No Contract (Foster)",
+      "total": 2,
+      "dogs": 1,
+      "cats": 1
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",

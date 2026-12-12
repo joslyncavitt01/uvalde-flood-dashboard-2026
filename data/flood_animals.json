@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-12T01:58:09Z",
+  "lastUpdated": "2026-12-12T02:13:31Z",
   "totals": {
     "total": 377,
     "dogs": 242,
     "cats": 135,
     "On Property": 10,
     "In Foster (Available for Adoption)": 7,
-    "In Foster (Unavailable for Adoption)": 5,
+    "In Foster (Unavailable for Adoption)": 4,
     "Safety Net Foster (Pending RTO)": 0,
-    "Adopted / Pending": 281,
+    "Adopted / Pending": 282,
     "Transferred Out": 70,
     "Deceased": 4,
     "Return to Owner": 16,
-    "Adopted / Pending (tile)": 265,
+    "Adopted / Pending (tile)": 266,
     "On Property (Available)": 8,
     "On Property (Unavailable)": 2
   },
@@ -55,9 +55,9 @@
       "total": 104,
       "On Property": 4,
       "In Foster (Available for Adoption)": 2,
-      "In Foster (Unavailable for Adoption)": 3,
+      "In Foster (Unavailable for Adoption)": 2,
       "Safety Net Foster (Pending RTO)": 0,
-      "Adopted / Pending": 68,
+      "Adopted / Pending": 69,
       "Transferred Out": 26,
       "Deceased": 1
     },
@@ -174,9 +174,9 @@
       "lastIntake": "2026-07-16",
       "On Property": 4,
       "In Foster (Available for Adoption)": 2,
-      "In Foster (Unavailable for Adoption)": 3,
+      "In Foster (Unavailable for Adoption)": 2,
       "Safety Net Foster (Pending RTO)": 0,
-      "Adopted / Pending": 52,
+      "Adopted / Pending": 53,
       "Transferred Out": 22,
       "Deceased": 1
     },
@@ -361,24 +361,6 @@
       "Deceased": 0
     },
     {
-      "shelter": "Del Rio Animal Control",
-      "total": 7,
-      "dogs": 0,
-      "cats": 7,
-      "city": "Del Rio",
-      "county": "Val Verde",
-      "nwsZone": null,
-      "firstIntake": "2026-07-19",
-      "lastIntake": "2026-07-19",
-      "On Property": 0,
-      "In Foster (Available for Adoption)": 0,
-      "In Foster (Unavailable for Adoption)": 0,
-      "Safety Net Foster (Pending RTO)": 0,
-      "Adopted / Pending": 0,
-      "Transferred Out": 7,
-      "Deceased": 0
-    },
-    {
       "shelter": "City of Hondo Animal Shelter",
       "total": 7,
       "dogs": 7,
@@ -394,6 +376,24 @@
       "Safety Net Foster (Pending RTO)": 0,
       "Adopted / Pending": 6,
       "Transferred Out": 1,
+      "Deceased": 0
+    },
+    {
+      "shelter": "Del Rio Animal Control",
+      "total": 7,
+      "dogs": 0,
+      "cats": 7,
+      "city": "Del Rio",
+      "county": "Val Verde",
+      "nwsZone": null,
+      "firstIntake": "2026-07-19",
+      "lastIntake": "2026-07-19",
+      "On Property": 0,
+      "In Foster (Available for Adoption)": 0,
+      "In Foster (Unavailable for Adoption)": 0,
+      "Safety Net Foster (Pending RTO)": 0,
+      "Adopted / Pending": 0,
+      "Transferred Out": 7,
       "Deceased": 0
     }
   ],
@@ -441,14 +441,14 @@
     },
     {
       "property": "TLAC",
-      "area": "Cat Intake Room",
+      "area": "Ringworm",
       "total": 2,
       "dogs": 0,
       "cats": 2
     },
     {
       "property": "TLAC",
-      "area": "Ringworm",
+      "area": "Cat Intake Room",
       "total": 2,
       "dogs": 0,
       "cats": 2
@@ -485,17 +485,17 @@
     },
     {
       "bucket": "On Property",
-      "status": "Unavailable (Shelter)",
-      "total": 1,
-      "dogs": 0,
-      "cats": 1
-    },
-    {
-      "bucket": "On Property",
       "status": "Unavailable - Shelter BQ",
       "total": 1,
       "dogs": 1,
       "cats": 0
+    },
+    {
+      "bucket": "On Property",
+      "status": "Unavailable (Shelter)",
+      "total": 1,
+      "dogs": 0,
+      "cats": 1
     },
     {
       "bucket": "In Foster (Available for Adoption)",
@@ -520,14 +520,14 @@
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Possible Adoption - No Contract (Foster)",
-      "total": 2,
-      "dogs": 1,
+      "status": "Reported Lost/Stolen (Foster)",
+      "total": 1,
+      "dogs": 0,
       "cats": 1
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Reported Lost/Stolen (Foster)",
+      "status": "Possible Adoption - No Contract (Foster)",
       "total": 1,
       "dogs": 0,
       "cats": 1
@@ -535,8 +535,8 @@
     {
       "bucket": "Adopted / Pending",
       "status": "Healthy in Home",
-      "total": 256,
-      "dogs": 164,
+      "total": 257,
+      "dogs": 165,
       "cats": 92
     },
     {

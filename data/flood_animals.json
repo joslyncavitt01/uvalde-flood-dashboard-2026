@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-12T18:57:47Z",
+  "lastUpdated": "2026-12-12T19:13:06Z",
   "totals": {
     "total": 377,
     "dogs": 242,
     "cats": 135,
-    "On Property": 10,
+    "On Property": 9,
     "In Foster (Available for Adoption)": 7,
     "In Foster (Unavailable for Adoption)": 4,
     "Safety Net Foster (Pending RTO)": 0,
-    "Adopted / Pending": 282,
+    "Adopted / Pending": 283,
     "Transferred Out": 70,
     "Deceased": 4,
     "Return to Owner": 16,
-    "Adopted / Pending (tile)": 266,
-    "On Property (Available)": 8,
+    "Adopted / Pending (tile)": 267,
+    "On Property (Available)": 7,
     "On Property (Unavailable)": 2
   },
   "byDay": [
@@ -152,11 +152,11 @@
     {
       "date": "2026-07-29",
       "total": 11,
-      "On Property": 2,
+      "On Property": 1,
       "In Foster (Available for Adoption)": 0,
       "In Foster (Unavailable for Adoption)": 0,
       "Safety Net Foster (Pending RTO)": 0,
-      "Adopted / Pending": 7,
+      "Adopted / Pending": 8,
       "Transferred Out": 0,
       "Deceased": 2
     }
@@ -190,11 +190,11 @@
       "nwsZone": "Surveillance Zone",
       "firstIntake": "2026-07-17",
       "lastIntake": "2026-07-29",
-      "On Property": 3,
+      "On Property": 2,
       "In Foster (Available for Adoption)": 2,
       "In Foster (Unavailable for Adoption)": 0,
       "Safety Net Foster (Pending RTO)": 0,
-      "Adopted / Pending": 73,
+      "Adopted / Pending": 74,
       "Transferred Out": 0,
       "Deceased": 2
     },
@@ -466,29 +466,15 @@
       "total": 1,
       "dogs": 1,
       "cats": 0
-    },
-    {
-      "property": "TLAC",
-      "area": "TLAC Cattery",
-      "total": 1,
-      "dogs": 0,
-      "cats": 1
     }
   ],
   "statusDetail": [
     {
       "bucket": "On Property",
       "status": "Available (Shelter)",
-      "total": 8,
+      "total": 7,
       "dogs": 4,
-      "cats": 4
-    },
-    {
-      "bucket": "On Property",
-      "status": "Unavailable - Shelter BQ",
-      "total": 1,
-      "dogs": 1,
-      "cats": 0
+      "cats": 3
     },
     {
       "bucket": "On Property",
@@ -496,6 +482,13 @@
       "total": 1,
       "dogs": 0,
       "cats": 1
+    },
+    {
+      "bucket": "On Property",
+      "status": "Unavailable - Shelter BQ",
+      "total": 1,
+      "dogs": 1,
+      "cats": 0
     },
     {
       "bucket": "In Foster (Available for Adoption)",
@@ -520,14 +513,14 @@
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Reported Lost/Stolen (Foster)",
+      "status": "Possible Adoption - No Contract (Foster)",
       "total": 1,
       "dogs": 0,
       "cats": 1
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Possible Adoption - No Contract (Foster)",
+      "status": "Reported Lost/Stolen (Foster)",
       "total": 1,
       "dogs": 0,
       "cats": 1
@@ -535,9 +528,9 @@
     {
       "bucket": "Adopted / Pending",
       "status": "Healthy in Home",
-      "total": 258,
+      "total": 259,
       "dogs": 166,
-      "cats": 92
+      "cats": 93
     },
     {
       "bucket": "Adopted / Pending",

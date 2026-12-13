@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T20:49:41Z",
+  "lastUpdated": "2026-12-13T21:05:10Z",
   "totals": {
     "total": 377,
     "dogs": 242,
@@ -462,14 +462,14 @@
     },
     {
       "property": "TLAC",
-      "area": "TLAC Cattery",
+      "area": "Ringworm",
       "total": 1,
       "dogs": 0,
       "cats": 1
     },
     {
       "property": "TLAC",
-      "area": "Ringworm",
+      "area": "TLAC Cattery",
       "total": 1,
       "dogs": 0,
       "cats": 1
@@ -513,14 +513,14 @@
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Reported Lost/Stolen (Foster)",
+      "status": "Possible Adoption - No Contract (Foster)",
       "total": 1,
       "dogs": 0,
       "cats": 1
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Possible Adoption - No Contract (Foster)",
+      "status": "Reported Lost/Stolen (Foster)",
       "total": 1,
       "dogs": 0,
       "cats": 1

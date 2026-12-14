@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T07:52:51Z",
+  "lastUpdated": "2026-12-14T08:08:26Z",
   "totals": {
     "total": 377,
     "dogs": 242,
@@ -455,6 +455,13 @@
     },
     {
       "property": "TLAC",
+      "area": "Building 2 - Dog",
+      "total": 1,
+      "dogs": 1,
+      "cats": 0
+    },
+    {
+      "property": "TLAC",
       "area": "Ringworm",
       "total": 1,
       "dogs": 0,
@@ -466,13 +473,6 @@
       "total": 1,
       "dogs": 0,
       "cats": 1
-    },
-    {
-      "property": "TLAC",
-      "area": "Building 2 - Dog",
-      "total": 1,
-      "dogs": 1,
-      "cats": 0
     }
   ],
   "statusDetail": [
@@ -485,17 +485,17 @@
     },
     {
       "bucket": "On Property",
-      "status": "Unavailable (Shelter)",
-      "total": 1,
-      "dogs": 0,
-      "cats": 1
-    },
-    {
-      "bucket": "On Property",
       "status": "Unavailable - Shelter BQ",
       "total": 1,
       "dogs": 1,
       "cats": 0
+    },
+    {
+      "bucket": "On Property",
+      "status": "Unavailable (Shelter)",
+      "total": 1,
+      "dogs": 0,
+      "cats": 1
     },
     {
       "bucket": "In Foster (Available for Adoption)",

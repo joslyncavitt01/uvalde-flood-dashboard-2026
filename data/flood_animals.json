@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-15T23:24:22Z",
+  "lastUpdated": "2026-12-16T02:15:24Z",
   "totals": {
     "total": 377,
     "dogs": 242,
     "cats": 135,
     "On Property": 10,
     "In Foster (Available for Adoption)": 5,
-    "In Foster (Unavailable for Adoption)": 4,
+    "In Foster (Unavailable for Adoption)": 3,
     "Safety Net Foster (Pending RTO)": 0,
-    "Adopted / Pending": 284,
+    "Adopted / Pending": 285,
     "Transferred Out": 70,
     "Deceased": 4,
     "Return to Owner": 16,
-    "Adopted / Pending (tile)": 268,
+    "Adopted / Pending (tile)": 269,
     "On Property (Available)": 9,
     "On Property (Unavailable)": 1
   },
@@ -55,9 +55,9 @@
       "total": 104,
       "On Property": 5,
       "In Foster (Available for Adoption)": 1,
-      "In Foster (Unavailable for Adoption)": 2,
+      "In Foster (Unavailable for Adoption)": 1,
       "Safety Net Foster (Pending RTO)": 0,
-      "Adopted / Pending": 69,
+      "Adopted / Pending": 70,
       "Transferred Out": 26,
       "Deceased": 1
     },
@@ -174,9 +174,9 @@
       "lastIntake": "2026-07-16",
       "On Property": 5,
       "In Foster (Available for Adoption)": 1,
-      "In Foster (Unavailable for Adoption)": 2,
+      "In Foster (Unavailable for Adoption)": 1,
       "Safety Net Foster (Pending RTO)": 0,
-      "Adopted / Pending": 53,
+      "Adopted / Pending": 54,
       "Transferred Out": 22,
       "Deceased": 1
     },
@@ -271,24 +271,6 @@
       "Deceased": 0
     },
     {
-      "shelter": "City of Dilley",
-      "total": 14,
-      "dogs": 12,
-      "cats": 2,
-      "city": "Dilley",
-      "county": "Frio",
-      "nwsZone": "Infested Zone",
-      "firstIntake": "2026-07-13",
-      "lastIntake": "2026-07-18",
-      "On Property": 0,
-      "In Foster (Available for Adoption)": 0,
-      "In Foster (Unavailable for Adoption)": 0,
-      "Safety Net Foster (Pending RTO)": 0,
-      "Adopted / Pending": 3,
-      "Transferred Out": 11,
-      "Deceased": 0
-    },
-    {
       "shelter": "Asherton Animal Control Center",
       "total": 14,
       "dogs": 14,
@@ -304,6 +286,24 @@
       "Safety Net Foster (Pending RTO)": 0,
       "Adopted / Pending": 12,
       "Transferred Out": 1,
+      "Deceased": 0
+    },
+    {
+      "shelter": "City of Dilley",
+      "total": 14,
+      "dogs": 12,
+      "cats": 2,
+      "city": "Dilley",
+      "county": "Frio",
+      "nwsZone": "Infested Zone",
+      "firstIntake": "2026-07-13",
+      "lastIntake": "2026-07-18",
+      "On Property": 0,
+      "In Foster (Available for Adoption)": 0,
+      "In Foster (Unavailable for Adoption)": 0,
+      "Safety Net Foster (Pending RTO)": 0,
+      "Adopted / Pending": 3,
+      "Transferred Out": 11,
       "Deceased": 0
     },
     {
@@ -441,13 +441,6 @@
     },
     {
       "property": "TLAC",
-      "area": "Cat Intake Room",
-      "total": 2,
-      "dogs": 0,
-      "cats": 2
-    },
-    {
-      "property": "TLAC",
       "area": "Building 3 - Dog",
       "total": 2,
       "dogs": 2,
@@ -455,10 +448,10 @@
     },
     {
       "property": "TLAC",
-      "area": "Building 2 - Dog",
-      "total": 1,
-      "dogs": 1,
-      "cats": 0
+      "area": "Cat Intake Room",
+      "total": 2,
+      "dogs": 0,
+      "cats": 2
     },
     {
       "property": "TLAC",
@@ -466,6 +459,13 @@
       "total": 1,
       "dogs": 0,
       "cats": 1
+    },
+    {
+      "property": "TLAC",
+      "area": "Building 2 - Dog",
+      "total": 1,
+      "dogs": 1,
+      "cats": 0
     }
   ],
   "statusDetail": [
@@ -493,9 +493,9 @@
     {
       "bucket": "In Foster (Unavailable for Adoption)",
       "status": "Possible Adoption - No Contract (Foster)",
-      "total": 2,
+      "total": 1,
       "dogs": 0,
-      "cats": 2
+      "cats": 1
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
@@ -514,9 +514,9 @@
     {
       "bucket": "Adopted / Pending",
       "status": "Healthy in Home",
-      "total": 260,
+      "total": 261,
       "dogs": 166,
-      "cats": 94
+      "cats": 95
     },
     {
       "bucket": "Adopted / Pending",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T04:55:29Z",
+  "lastUpdated": "2026-12-17T11:55:22Z",
   "totals": {
     "total": 377,
     "dogs": 242,
@@ -499,14 +499,14 @@
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Unavailable - Foster to Adopt (Foster)",
+      "status": "Reported Lost/Stolen (Foster)",
       "total": 1,
       "dogs": 0,
       "cats": 1
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
-      "status": "Reported Lost/Stolen (Foster)",
+      "status": "Unavailable - Foster to Adopt (Foster)",
       "total": 1,
       "dogs": 0,
       "cats": 1

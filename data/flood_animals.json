@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-22T01:51:49Z",
+  "lastUpdated": "2026-12-22T02:07:11Z",
   "totals": {
     "total": 377,
     "dogs": 242,
     "cats": 135,
     "On Property": 6,
-    "In Foster (Available for Adoption)": 7,
-    "In Foster (Unavailable for Adoption)": 3,
+    "In Foster (Available for Adoption)": 6,
+    "In Foster (Unavailable for Adoption)": 4,
     "Safety Net Foster (Pending RTO)": 0,
     "Adopted / Pending": 287,
     "Transferred Out": 70,
@@ -54,8 +54,8 @@
       "date": "2026-07-16",
       "total": 104,
       "On Property": 3,
-      "In Foster (Available for Adoption)": 2,
-      "In Foster (Unavailable for Adoption)": 1,
+      "In Foster (Available for Adoption)": 1,
+      "In Foster (Unavailable for Adoption)": 2,
       "Safety Net Foster (Pending RTO)": 0,
       "Adopted / Pending": 71,
       "Transferred Out": 26,
@@ -173,8 +173,8 @@
       "firstIntake": "2026-07-16",
       "lastIntake": "2026-07-16",
       "On Property": 3,
-      "In Foster (Available for Adoption)": 2,
-      "In Foster (Unavailable for Adoption)": 1,
+      "In Foster (Available for Adoption)": 1,
+      "In Foster (Unavailable for Adoption)": 2,
       "Safety Net Foster (Pending RTO)": 0,
       "Adopted / Pending": 55,
       "Transferred Out": 22,
@@ -479,15 +479,15 @@
     {
       "bucket": "In Foster (Available for Adoption)",
       "status": "Available - Sleepover Foster",
-      "total": 2,
-      "dogs": 2,
+      "total": 1,
+      "dogs": 1,
       "cats": 0
     },
     {
       "bucket": "In Foster (Unavailable for Adoption)",
       "status": "Possible Adoption - No Contract (Foster)",
-      "total": 1,
-      "dogs": 0,
+      "total": 2,
+      "dogs": 1,
       "cats": 1
     },
     {

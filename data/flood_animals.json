@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T01:51:10Z",
+  "lastUpdated": "2026-12-23T13:44:23Z",
   "totals": {
     "total": 377,
     "dogs": 242,
@@ -514,9 +514,9 @@
     {
       "bucket": "Adopted / Pending",
       "status": "Pre-Adopt - Awaiting Surgery (Adopter)",
-      "total": 19,
+      "total": 18,
       "dogs": 16,
-      "cats": 3
+      "cats": 2
     },
     {
       "bucket": "Adopted / Pending",
@@ -524,6 +524,13 @@
       "total": 4,
       "dogs": 4,
       "cats": 0
+    },
+    {
+      "bucket": "Adopted / Pending",
+      "status": "Ready to Outcome Pre-Adopt (Adopter)",
+      "total": 1,
+      "dogs": 0,
+      "cats": 1
     },
     {
       "bucket": "Transferred Out",
